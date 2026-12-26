@@ -1,15 +1,1395 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-26T12:13:43.517Z",
+  "exportedAt": "2026-12-26T16:46:06.082Z",
   "streams": [
+    {
+      "title": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "date": "2023/12/25",
+      "setlist": ""
+    },
+    {
+      "title": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "date": "2024/01/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "date": "2024/02/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "date": "2024/03/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "date": "2024/04/28",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "date": "2024/06/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "date": "2024/09/30",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "date": "2024/08/29",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "date": "2024/09/25",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "date": "2024/09/29",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "date": "2024/10/09",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗デビュー11カ月きねんび。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9J4dyEgRDHY",
+      "date": "2024/10/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗新衣装で歌っちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "K8DJA4qRtyg",
+      "date": "2024/11/04",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗1周年前夜祭！ぷちお知らせもアリ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "HNu4C2EcHp0",
+      "date": "2024/11/23",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗クリスマスイヴ、しっとり歌いましょう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "YBPe0Kp0bw8",
+      "date": "2024/12/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗はじめてのおうち3Dで。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vLe60XayfGU",
+      "date": "2025/01/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 コラボ歌枠 〗魔眼組でリアルタイムセッション🎸🎤の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KQBbqR_M8pc",
+      "date": "2025/01/21",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "-XSA2fx7AJw",
+      "date": "2025/02/01",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗アーカイブはメン限どす。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "Nbqbk0uIz2c",
+      "date": "2025/03/09",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗アーカイブはきっとメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "JHeS2IGWgP0",
+      "date": "2025/04/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗アーカイブメン限。〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "seFSaJyIkzU",
+      "date": "2025/06/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 アカペラ歌枠 〗なつ～だね～～🍑※アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "kqC7Ipwpq54",
+      "date": "2025/07/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 コラボ歌枠 〗夏のリアルタイムセッション🎸🎤の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "6Bo-97CBrXA",
+      "date": "2025/08/17",
+      "setlist": ""
+    },
+    {
+      "title": "〖 歌枠 〗世にも珍しいオケありの歌枠となっております。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "L3jIagvkbeI",
+      "date": "2025/08/31",
+      "setlist": ""
+    },
+    {
+      "title": "〖 歌枠 〗40万人記念！オケあり、アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "WMIgLDtf6Lc",
+      "date": "2025/11/13",
+      "setlist": ""
+    },
+    {
+      "title": "〖 歌枠 〗アカペラ、アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "wQf8yQJvaxg",
+      "date": "2025/12/04",
+      "setlist": ""
+    },
+    {
+      "title": "〖 歌枠 〗イヴ、アカペラ、アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "zn3Q5xlPqGs",
+      "date": "2025/12/24",
+      "setlist": ""
+    },
+    {
+      "title": "歌うよ。アーカイブメン限。",
+      "videoId": "qQ5pWSVXRBk",
+      "date": "2026/01/19",
+      "setlist": ""
+    },
+    {
+      "title": "🍫アーカイブはメン限🍫",
+      "videoId": "B519jgDBiAc",
+      "date": "2026/03/24",
+      "setlist": ""
+    },
+    {
+      "title": "💀歌枠。アーカイブはメン限💀",
+      "videoId": "PqrhWEMUUKI",
+      "date": "2026/04/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 #ぶいすぽわんにゃんバトル 〗うみんぐ平成アニソン歌枠リレー‼️の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9T7KqXTs-wU",
+      "date": "2026/05/09",
+      "setlist": ""
+    },
+    {
+      "title": "💀アーカイブはメン限💀",
+      "videoId": "IqpSqF_-dc8",
+      "date": "2026/05/25",
+      "setlist": ""
+    },
+    {
+      "title": "💀アーカイブはメン限💀",
+      "videoId": "WPtczHJ7oxI",
+      "date": "2026/06/29",
+      "setlist": ""
+    },
+    {
+      "title": "雨の音、静かに歌う。#shorts",
+      "videoId": "IDt_Ej-DpQA",
+      "date": "2026/07/03",
+      "setlist": ""
+    },
+    {
+      "title": "💀アーカイブはメン限💀",
+      "videoId": "LDLBFMJA8a4",
+      "date": "2026/08/03",
+      "setlist": ""
+    },
+    {
+      "title": "歌枠。アーカイブはメン限💀",
+      "videoId": "isvnQM3CvT0",
+      "date": "2026/08/24",
+      "setlist": ""
+    },
+    {
+      "title": "うたうヶﾛ🐸アーカイブはメン限🐸",
+      "videoId": "IMO8aIVGI_o",
+      "date": "2026/09/04",
+      "setlist": ""
+    },
+    {
+      "title": "🎃アーカイブはメン限🐸",
+      "videoId": "aQqJjcuIaPY",
+      "date": "2026/10/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 #秋を奏でる歌枠リレー 〗うたうにょ～🎤の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "ydeWvwe8_0U",
+      "date": "2026/10/20",
+      "setlist": ""
+    },
+    {
+      "title": "🐸世にも珍しい鼻声歌枠🐸",
+      "videoId": "MxyWNzvrDxo",
+      "date": "2026/09/24",
+      "setlist": ""
+    },
+    {
+      "title": "〖 #ぶいすぽハロウィン 〗ハッピーハロウィン🎃歌っちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "W1schIMm6nA",
+      "date": "2026/10/31",
+      "setlist": ""
+    },
+    {
+      "title": "アーカイブはメン限だよ🎤",
+      "videoId": "5zheQb4E8TE",
+      "date": "2026/12/10",
+      "setlist": ""
+    },
+    {
+      "title": "🎁歌枠🎅アーカイブメン限🎁",
+      "videoId": "ByKrjw305v0",
+      "date": "2026/12/22",
+      "setlist": ""
+    },
     {
       "title": "〖 収益化＆メンシ解禁 〗めでたな日だし、うたうか。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
       "videoId": "C1m_m9WRMfs",
-      "date": "2023/12/13",
+      "date": "2023-12-13",
       "setlist": "\n34:04 チューリップ(アカペラ)\n37:40 気まぐれロマンティック\n50:02 星間飛行\n58:33 空色デイズ(アカペラ)くろむさんver\n1:04:48 空色デイズ(アカペラ) くろむちゃんver\n1:07:43 All I want for Christmas is you(アカペラ)\n1:14:38 夢をかなえてドラえもん(アカペラ)\n1:21:32 God knows\n"
     }
   ],
-  "registeredSongs": [],
-  "streamDates": {},
+  "registeredSongs": [
+    {
+      "title": "クリスマスソング",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 1132
+    },
+    {
+      "title": "The Everlasting Guilty Crown",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 1905
+    },
+    {
+      "title": "気まぐれロマンティック",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 2519
+    },
+    {
+      "title": "歌舞伎町の女王",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 3332
+    },
+    {
+      "title": "hard to love",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 3728
+    },
+    {
+      "title": "ギラギラ",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 4139
+    },
+    {
+      "title": "カタオモイ",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 4673
+    },
+    {
+      "title": "トウキョウ・シャンディ・ランデヴ",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 5402
+    },
+    {
+      "title": "ただ君に晴れ",
+      "stream": "〖 歌枠 〗みなさんと初めてのめりくり！うたお🎵の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "bZlT-IUZ4CQ",
+      "time": 5881
+    },
+    {
+      "title": "RAINBOW",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 830
+    },
+    {
+      "title": "あなたクランケン",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 1497
+    },
+    {
+      "title": "魂のルフラン",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 2324
+    },
+    {
+      "title": "空色デイズ",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 2951
+    },
+    {
+      "title": "そこに空があるから",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 4315
+    },
+    {
+      "title": "かもめが翔んだ日",
+      "stream": "〖 歌枠 〗デビュー2カ月記念日！うたっちゃお。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "TKZXgOBPSnA",
+      "time": 5173
+    },
+    {
+      "title": "秒針を噛む",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 1149
+    },
+    {
+      "title": "晩餐歌",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 1878
+    },
+    {
+      "title": "青春コンプレックス",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 2297
+    },
+    {
+      "title": "subtitle",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 2958
+    },
+    {
+      "title": "ひとりごつ",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 3293
+    },
+    {
+      "title": "ハム太郎とっとこうた",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 3437
+    },
+    {
+      "title": "およげ！たいやきくん/",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 3521
+    },
+    {
+      "title": "光るなら",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 3642
+    },
+    {
+      "title": "瞬き",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 3792
+    },
+    {
+      "title": "カントリーロード",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 4267
+    },
+    {
+      "title": "さよならエレジー",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 4803
+    },
+    {
+      "title": "風になる",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 5480
+    },
+    {
+      "title": "コネクト",
+      "stream": "〖 アカペラ歌枠 〗デビュー3ヶ月記念日💀15万人ありがとう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "8UQWSPd5634",
+      "time": 6177
+    },
+    {
+      "title": "Girl in the Mirror",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 1495
+    },
+    {
+      "title": "10月無口な君を忘れる",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 2173
+    },
+    {
+      "title": "残響散歌",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 3192
+    },
+    {
+      "title": "GILA GILA",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 3954
+    },
+    {
+      "title": "怪獣の花唄",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 4152
+    },
+    {
+      "title": "夜に駆ける",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 4896
+    },
+    {
+      "title": "粛聖!! ロリ神レクイエム☆",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 5670
+    },
+    {
+      "title": "オトナブルー",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 6255
+    },
+    {
+      "title": "ブルーバード",
+      "stream": "〖 アカペラ歌枠 〗デビュー4ヶ月記念日。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "rgeNcetBPDs",
+      "time": 6907
+    },
+    {
+      "title": "bin",
+      "stream": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "time": 1300
+    },
+    {
+      "title": "RE:I AM",
+      "stream": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "time": 1865
+    },
+    {
+      "title": "花になって",
+      "stream": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "time": 2670
+    },
+    {
+      "title": "ビビデバ",
+      "stream": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "time": 3746
+    },
+    {
+      "title": "愛を伝えたいだとか",
+      "stream": "〖 アカペラ歌枠 〗今日は24日なんだ、だからデビュー5ヵ月記念日なんだ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "9pkAhJBlctU",
+      "time": 4040
+    },
+    {
+      "title": "異邦人",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 1781
+    },
+    {
+      "title": "カブトムシ",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 2205
+    },
+    {
+      "title": "逆光",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 2946
+    },
+    {
+      "title": "創世のアクエリオン",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 3142
+    },
+    {
+      "title": "ANIMA",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 3995
+    },
+    {
+      "title": "罪と罰",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 4382
+    },
+    {
+      "title": "丸の内サディスティック",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 5042
+    },
+    {
+      "title": "RAINBOW",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 5857
+    },
+    {
+      "title": "Subtitle",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 5993
+    },
+    {
+      "title": "untitled〜for her〜",
+      "stream": "〖 アカペラ歌枠 〗本日、デビューナナカゲツ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "vFRkMAsgXy4",
+      "time": 6895
+    },
+    {
+      "title": "最上級にかわいいの",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 880
+    },
+    {
+      "title": "My dearest",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 998
+    },
+    {
+      "title": "DEPARTURES",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 1499
+    },
+    {
+      "title": "Can't Stop Fallin' in Love",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 1582
+    },
+    {
+      "title": "Departures 〜あなたにおくるアイの歌〜",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 1670
+    },
+    {
+      "title": "Believe",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2059
+    },
+    {
+      "title": "Silly",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2176
+    },
+    {
+      "title": "One Last Kiss",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2541
+    },
+    {
+      "title": "フリージア",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2790
+    },
+    {
+      "title": "可愛いあの子が気にゐらない",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2833
+    },
+    {
+      "title": "トリセツ",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2944
+    },
+    {
+      "title": "君って",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 2993
+    },
+    {
+      "title": "気になるあの子",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 3256
+    },
+    {
+      "title": "ミス・パラレルワールド",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 3338
+    },
+    {
+      "title": "風になる",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 3551
+    },
+    {
+      "title": "世界の約束",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 3823
+    },
+    {
+      "title": "いのちの名前",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 3997
+    },
+    {
+      "title": "歌舞伎町の女王",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 4892
+    },
+    {
+      "title": "一度だけの恋なら",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 5373
+    },
+    {
+      "title": "踊り子",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 6062
+    },
+    {
+      "title": "踊",
+      "stream": "〖 アカペラ歌枠 〗明日の3Dに向けて練習。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "37JMBulYTKk",
+      "time": 6367
+    },
+    {
+      "title": "君をのせて",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 1414
+    },
+    {
+      "title": "テルーの唄",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 1892
+    },
+    {
+      "title": "カントリーロード",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 2284
+    },
+    {
+      "title": "いのちの名前",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 2760
+    },
+    {
+      "title": "やさしさに包まれたなら",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 3687
+    },
+    {
+      "title": "いつも何度でも",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 4124
+    },
+    {
+      "title": "さよならの夏 ～コクリコ坂から～",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 5066
+    },
+    {
+      "title": "忘れ時の言の葉 feat.安次嶺希和子",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 5737
+    },
+    {
+      "title": "もののけ姫",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 6382
+    },
+    {
+      "title": "となりのトトロ",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 6777
+    },
+    {
+      "title": "風になる",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 7453
+    },
+    {
+      "title": "Arrietty's Song",
+      "stream": "〖 アカペラ歌枠 〗夏の終わり、ジブリ歌枠。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "snIBs5f2yCk",
+      "time": 7894
+    },
+    {
+      "title": "粉雪",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 637
+    },
+    {
+      "title": "涙そうそう",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 1140
+    },
+    {
+      "title": "ドライフラワー",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 1519
+    },
+    {
+      "title": "月光",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 2066
+    },
+    {
+      "title": "シンデレラボーイ",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 2233
+    },
+    {
+      "title": "愛をこめて花束を",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 2694
+    },
+    {
+      "title": "三日月",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 3262
+    },
+    {
+      "title": "君って",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 3665
+    },
+    {
+      "title": "The Everlasting Guilty Crown",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 3752
+    },
+    {
+      "title": "炉心融解",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 3964
+    },
+    {
+      "title": "I beg you",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4088
+    },
+    {
+      "title": "罪と罰",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4351
+    },
+    {
+      "title": "コッペリアの柩",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4561
+    },
+    {
+      "title": "愛して愛して愛して",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4688
+    },
+    {
+      "title": "ODDS&ENDS",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4784
+    },
+    {
+      "title": "おしりかじり虫",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 4897
+    },
+    {
+      "title": "ハレ晴レユカイ",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 5041
+    },
+    {
+      "title": "シャルル",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 5143
+    },
+    {
+      "title": "秒針を噛む",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 5438
+    },
+    {
+      "title": "乙女解剖",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 5707
+    },
+    {
+      "title": "晴る",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 5943
+    },
+    {
+      "title": "紅蓮華",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 6036
+    },
+    {
+      "title": "今夜はブギーバック",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 6083
+    },
+    {
+      "title": "ETA",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 6206
+    },
+    {
+      "title": "はいよろこんで",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 6274
+    },
+    {
+      "title": "ビビデバ",
+      "stream": "〖 アカペラ歌枠 〗デビュー10ヶ月＆3D化けっていきねん。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "KeFdU7J1CE4",
+      "time": 6304
+    },
+    {
+      "title": "メリクリ",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 907
+    },
+    {
+      "title": "私は最強",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 1689
+    },
+    {
+      "title": "Tot Musica",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 2064
+    },
+    {
+      "title": "深海少女",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 2112
+    },
+    {
+      "title": "群青",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 2137
+    },
+    {
+      "title": "悪魔の子",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 2627
+    },
+    {
+      "title": "Precious",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 2760
+    },
+    {
+      "title": "瞬き",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 3172
+    },
+    {
+      "title": "GLAMOROUS SKY",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 3559
+    },
+    {
+      "title": "traveling",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 3901
+    },
+    {
+      "title": "First Love",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 3916
+    },
+    {
+      "title": "10月無口な君を忘れる",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 4275
+    },
+    {
+      "title": "長く短い祭",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5033
+    },
+    {
+      "title": "妖怪人間ベムオープニング",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5077
+    },
+    {
+      "title": "魂のルフラン",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5189
+    },
+    {
+      "title": "メルト",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5640
+    },
+    {
+      "title": "NEVER END",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5815
+    },
+    {
+      "title": "ギブス",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 5921
+    },
+    {
+      "title": "カタオモイ",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 6009
+    },
+    {
+      "title": "RE:I AM",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "SDUDHktTszc",
+      "time": 6151
+    },
+    {
+      "title": "ワダツミの木",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 1135
+    },
+    {
+      "title": "トラボルタカスタム",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 1695
+    },
+    {
+      "title": "ここでキスして",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 1926
+    },
+    {
+      "title": "ギブス",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 2379
+    },
+    {
+      "title": "TSUNAMI",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 2882
+    },
+    {
+      "title": "ひとり",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3067
+    },
+    {
+      "title": "SAKURA",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3177
+    },
+    {
+      "title": "immature",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3396
+    },
+    {
+      "title": "最後の雨",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3557
+    },
+    {
+      "title": "レイニーブルー",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3686
+    },
+    {
+      "title": "恋に落ちて Fall in love",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3757
+    },
+    {
+      "title": "Jupiter",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3835
+    },
+    {
+      "title": "なごり雪",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 3992
+    },
+    {
+      "title": "雪の華",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 4118
+    },
+    {
+      "title": "怪獣の花唄",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 4440
+    },
+    {
+      "title": "やさしいキスをして",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 4708
+    },
+    {
+      "title": "未来予想図II",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 4794
+    },
+    {
+      "title": "石焼き芋",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 5236
+    },
+    {
+      "title": "あったかいんだからぁ♪",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 5363
+    },
+    {
+      "title": "流星群",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 5431
+    },
+    {
+      "title": "Everything",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 5767
+    },
+    {
+      "title": "逢いたくていま",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 5937
+    },
+    {
+      "title": "小さきもの",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 6206
+    },
+    {
+      "title": "ENDLESS STORY",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 6618
+    },
+    {
+      "title": "白日",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 6805
+    },
+    {
+      "title": "Last Christmas",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7019
+    },
+    {
+      "title": "All I Want For Christmas Is You",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7097
+    },
+    {
+      "title": "Santa Claus Is Coming To Town",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7246
+    },
+    {
+      "title": "Jingle Bell Rock",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7360
+    },
+    {
+      "title": "Jingle Bell",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7384
+    },
+    {
+      "title": "Silent Night",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7405
+    },
+    {
+      "title": "O Holy Night",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7412
+    },
+    {
+      "title": "We Wish You A Merry Christmas",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7572
+    },
+    {
+      "title": "赤鼻のトナカイ",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7592
+    },
+    {
+      "title": "Santa Tell Me",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7614
+    },
+    {
+      "title": "素敵なホリデイ",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7636
+    },
+    {
+      "title": "Yoü And I",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7671
+    },
+    {
+      "title": "Unconditionally",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7853
+    },
+    {
+      "title": "E.T.",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7875
+    },
+    {
+      "title": "Hot N Cold",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7902
+    },
+    {
+      "title": "One Last Time",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7913
+    },
+    {
+      "title": "Cruel Summer",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 7998
+    },
+    {
+      "title": "Sugar",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8070
+    },
+    {
+      "title": "Someone Like You",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8161
+    },
+    {
+      "title": "Hello",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8377
+    },
+    {
+      "title": "See You Again",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8392
+    },
+    {
+      "title": "Complicated",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8556
+    },
+    {
+      "title": "I Love You 3000",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8682
+    },
+    {
+      "title": "If I Ain't Got You",
+      "stream": "〖 アカペラ歌枠 〗アーカイブメン限。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+      "videoId": "aGx12vBtNz8",
+      "time": 8739
+    }
+  ],
+  "streamDates": {
+    "rgeNcetBPDs": "2024/03/24",
+    "9pkAhJBlctU": "2024/04/28",
+    "vFRkMAsgXy4": "2024/06/24",
+    "37JMBulYTKk": "2024/09/30",
+    "snIBs5f2yCk": "2024/08/29",
+    "KeFdU7J1CE4": "2024/09/25",
+    "SDUDHktTszc": "2024/09/29",
+    "aGx12vBtNz8": "2024/10/09",
+    "9J4dyEgRDHY": "2024/10/24",
+    "K8DJA4qRtyg": "2024/11/04",
+    "HNu4C2EcHp0": "2024/11/23",
+    "YBPe0Kp0bw8": "2024/12/24",
+    "vLe60XayfGU": "2025/01/24",
+    "KQBbqR_M8pc": "2025/01/21",
+    "-XSA2fx7AJw": "2025/02/01",
+    "Nbqbk0uIz2c": "2025/03/09",
+    "JHeS2IGWgP0": "2025/04/24",
+    "seFSaJyIkzU": "2025/06/24",
+    "kqC7Ipwpq54": "2025/07/24",
+    "6Bo-97CBrXA": "2025/08/17",
+    "L3jIagvkbeI": "2025/08/31",
+    "WMIgLDtf6Lc": "2025/11/13",
+    "wQf8yQJvaxg": "2025/12/04",
+    "zn3Q5xlPqGs": "2025/12/24",
+    "qQ5pWSVXRBk": "2026/01/19",
+    "B519jgDBiAc": "2026/03/24",
+    "PqrhWEMUUKI": "2026/04/24",
+    "9T7KqXTs-wU": "2026/05/09",
+    "IqpSqF_-dc8": "2026/05/25",
+    "WPtczHJ7oxI": "2026/06/29",
+    "IDt_Ej-DpQA": "2026/07/03",
+    "LDLBFMJA8a4": "2026/08/03",
+    "isvnQM3CvT0": "2026/08/24",
+    "IMO8aIVGI_o": "2026/09/04",
+    "aQqJjcuIaPY": "2026/10/24",
+    "ydeWvwe8_0U": "2026/10/20",
+    "MxyWNzvrDxo": "2026/09/24",
+    "W1schIMm6nA": "2026/10/31",
+    "5zheQb4E8TE": "2026/12/10",
+    "ByKrjw305v0": "2026/12/22"
+  },
   "deletedStreamIds": []
 }
