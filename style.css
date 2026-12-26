@@ -1,0 +1,1724 @@
+/* ページ全体 */
+body {
+    background-color: #131525;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+
+/* サイトタイトル */
+h1 {
+    color: #c5a8ff;
+    font-size: 36px;
+}
+
+/* 説明文 */
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 曲名入力欄 */
+input {
+    width: 300px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+/* 検索ボタン */
+button {
+    padding: 12px 24px;
+    background-color: #a78bfa;
+    color: #131525;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ボタンにマウスを乗せたとき */
+button:hover {
+    background-color: #c4b5fd;
+}
+
+/* 検索結果 */
+#searchResults {
+    margin-top: 40px;
+}
+
+/* 検索結果の各項目 */
+#searchResults p {
+    background-color: #252840;
+    padding: 15px;
+    border-radius: 8px;
+    width: 350px;
+    max-width: 90%;
+    margin: 10px auto;
+}
+
+/* 検索結果のリンク */
+#searchResults a {
+    color: #c5a8ff;
+    text-decoration: none;
+}
+
+/* リンクにマウスを乗せたとき */
+#searchResults a:hover {
+    text-decoration: underline;
+}
+
+/* 検索結果の詳細情報 */
+#searchResults p div {
+    font-size: 14px;
+    color: #b8b8cc;
+    margin-top: 8px;
+}
+
+/* 歌枠一覧 */
+#videoResults {
+    margin-top: 30px;
+}
+
+/* 歌枠一覧の各項目 */
+#videoResults p {
+    background-color: #252840;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+/* 動画リンク */
+#videoResults a {
+    color: #c5a8ff;
+    text-decoration: none;
+}
+
+/* 動画リンクにマウスを乗せたとき */
+#videoResults a:hover {
+    text-decoration: underline;
+}
+
+/* コメント解析結果 */
+#commentResults {
+    margin-top: 30px;
+}
+
+/* セットリスト候補 */
+.setlistBox {
+    background-color: #252840;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+/* 候補のタイトル */
+.setlistBox h3 {
+    color: #c5a8ff;
+    margin-bottom: 15px;
+}
+
+/* 曲名と時刻 */
+.setlistBox p {
+    font-size: 15px;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+/* 曲の編集欄 */
+.songEditRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+/* チェックボックス */
+.songCheck {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+/* 時刻入力欄 */
+.songTime {
+    width: 100px;
+    padding: 8px;
+    flex-shrink: 0;
+}
+
+/* 曲名入力欄 */
+.songTitle {
+    flex: 1;
+    width: 100px;
+    min-width: 0;
+    padding: 8px;
+}
+
+/* 登録ボタン */
+.setlistBox button {
+    margin-top: 15px;
+}
+
+/* スマホ向け */
+@media (max-width: 600px) {
+
+    .songEditRow {
+        flex-wrap: wrap;
+    }
+
+    .songTitle {
+        flex-basis: 100%;
+    }
+
+}
+
+/* バックアップ機能 */
+.backupArea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+/* バックアップ保存ボタン */
+#exportButton {
+    width: 250px;
+}
+
+/* ファイル選択欄 */
+#importFile {
+    width: 250px;
+    max-width: 90%;
+    background-color: #252840;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* 表示メッセージ */
+#backupMessage {
+    color: #c5a8ff;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* ブックマークボタン */
+.bookmarkButton {
+    display: block;
+    margin: 15px auto 0;
+    background-color: #51476f;
+    color: white;
+}
+
+/* 登録済み */
+.bookmarkButton[aria-pressed="true"] {
+    background-color: #a78bfa;
+    color: #131525;
+}
+
+/* ブックマーク一覧 */
+#bookmarkResults {
+    margin: 30px auto;
+    max-width: 600px;
+}
+
+/* ブックマークの各項目 */
+.bookmarkItem {
+    background-color: #252840;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* 曲名リンク */
+.bookmarkItem a {
+    color: #c5a8ff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* マウスを乗せたとき */
+.bookmarkItem a:hover {
+    text-decoration: underline;
+}
+
+/* 配信情報 */
+.bookmarkItem p {
+    color: #b8b8cc;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* 解除ボタン */
+.bookmarkItem button {
+    margin-top: 10px;
+    background-color: #57516f;
+    color: white;
+}
+
+/* ランキング全体 */
+#rankingResults {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+/* ランキングの各項目 */
+.rankingItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background-color: #252840;
+
+    padding: 20px;
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+}
+
+/* 順位 */
+.rankingPosition {
+    color: #c5a8ff;
+    font-size: 22px;
+    font-weight: bold;
+    min-width: 50px;
+}
+
+/* 曲名 */
+.rankingTitle {
+    color: white;
+    flex: 1;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* アクセス数 */
+.rankingCount {
+    color: #b8b8cc;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* 1位 */
+.rankingItem:first-child {
+    border: 2px solid #ffd700;
+}
+
+/* 2位 */
+.rankingItem:nth-child(2) {
+    border: 2px solid #c0c0c0;
+}
+
+/* 3位 */
+.rankingItem:nth-child(3) {
+    border: 2px solid #cd7f32;
+}
+
+/* ==========================
+   タブメニュー
+========================== */
+
+.tabMenu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    margin: 40px auto 30px;
+    max-width: 900px;
+}
+
+
+/* タブボタン */
+.tabButton {
+    background-color: #252840;
+    color: #b8b8cc;
+
+    border: 1px solid #454964;
+    border-radius: 10px;
+
+    padding: 14px 24px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* マウスを乗せたとき */
+.tabButton:hover {
+    background-color: #393d5c;
+}
+
+
+/* 選択中のタブ */
+.tabButton.active {
+    background-color: #a78bfa;
+    color: #131525;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   タブの表示切り替え
+========================== */
+
+/* 通常は非表示 */
+.tabContent {
+    display: none;
+
+    max-width: 1000px;
+    margin: 0 auto 60px;
+
+    padding: 20px;
+}
+
+
+/* 選択中だけ表示 */
+.tabContent.active {
+    display: block;
+}
+
+
+/* 管理画面 */
+#adminTab {
+    max-width: 900px;
+}
+
+
+/* 管理画面の区切り線 */
+#adminTab hr {
+    margin: 50px 0;
+    border: none;
+    border-top: 1px solid #454964;
+}
+
+
+/* スマホ向け */
+@media (max-width: 600px) {
+
+    .tabButton {
+        flex: 1 1 40%;
+        padding: 12px;
+    }
+
+    .tabContent {
+        padding: 10px;
+    }
+
+}
+
+/* 曲名ごとのグループ */
+.songGroup {
+    background-color: #252840;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+/* グループの見出し */
+.songGroup summary {
+    padding: 20px;
+    color: #c5a8ff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* マウスを乗せたとき */
+.songGroup summary:hover {
+    background-color: #393d5c;
+}
+
+/* 個別の歌唱記録 */
+.songRecord {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: #1b1e32;
+}
+
+/* 配信・時刻・補足情報 */
+.songRecord div {
+    color: #b8b8cc;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* YouTubeリンク */
+.songRecord a {
+    color: #c5a8ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* リンクにマウスを乗せたとき */
+.songRecord a:hover {
+    text-decoration: underline;
+}
+
+/* ブックマークボタン */
+.songRecord .bookmarkButton {
+    margin-top: 15px;
+}
+
+/* 検索オプション */
+.searchOptions {
+    margin: 25px auto 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+}
+
+/* 並び替えの文字 */
+.searchOptions label {
+    color: #b8b8cc;
+    font-size: 15px;
+}
+
+/* 並び替えメニュー */
+#sortSelect {
+    background-color: #252840;
+    color: white;
+
+    padding: 10px 15px;
+
+    border: 1px solid #454964;
+    border-radius: 8px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* 検索件数 */
+#searchCount {
+    color: #b8b8cc;
+    font-size: 14px;
+
+    margin: 20px auto;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .searchOptions {
+        flex-wrap: wrap;
+    }
+
+    #sortSelect {
+        max-width: 100%;
+    }
+
+}
+
+/* ==========================
+   STEP 20-1
+   スマートフォン対応
+========================== */
+
+/* 幅の計算に余白を含める */
+* {
+    box-sizing: border-box;
+}
+
+/* ページ全体 */
+body {
+    margin: 0;
+    padding: 40px 15px;
+}
+
+/* タイトル */
+h1 {
+    font-size: clamp(24px, 5vw, 36px);
+    overflow-wrap: anywhere;
+}
+
+/* 検索欄 */
+#searchInput {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* 検索結果 */
+#searchResults {
+    width: 100%;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 曲名グループ */
+.songGroup {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* 長い曲名や配信タイトルの折り返し */
+.songGroup,
+.songRecord,
+.bookmarkItem,
+.rankingItem {
+    overflow-wrap: anywhere;
+}
+
+/* ファイル選択欄 */
+input[type="file"] {
+    max-width: 100%;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    /* タブを2列にする */
+    .tabMenu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin: 25px auto;
+    }
+
+    .tabButton {
+        width: 100%;
+        padding: 12px 6px;
+        font-size: 14px;
+    }
+
+    /* タブの内容 */
+    .tabContent {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    /* 検索欄 */
+    #searchInput {
+        display: block;
+        width: 100%;
+        max-width: none;
+        margin-bottom: 10px;
+    }
+
+    /* 検索ボタン */
+    #searchButton {
+        width: 100%;
+        max-width: none;
+    }
+
+    /* 検索結果 */
+    .songGroup summary {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .songRecord {
+        margin: 8px;
+        padding: 15px;
+    }
+
+    /* ランキング */
+    .rankingItem {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .rankingPosition {
+        min-width: 40px;
+        font-size: 18px;
+    }
+
+    /* ブックマーク */
+    .bookmarkItem {
+        padding: 15px;
+    }
+
+    /* 管理画面 */
+    .setlistBox {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .songEditRow {
+        flex-wrap: wrap;
+    }
+
+    .songTitle {
+        flex: 1 1 100%;
+    }
+
+}
+
+/* 検索結果がない場合 */
+.noResults {
+    background-color: #252840;
+    border-radius: 10px;
+
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+
+    border: 1px solid #454964;
+}
+
+/* 見出し */
+.noResults h3 {
+    color: #c5a8ff;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* 説明文 */
+.noResults p {
+    color: #b8b8cc;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ==========================
+   STEP 20-3
+   検索結果の表示改善
+========================== */
+
+/* 個別の歌唱記録 */
+.songRecord {
+    padding: 20px;
+    margin: 12px;
+    border-radius: 12px;
+    background-color: #1b1e32;
+    border: 1px solid #353954;
+    text-align: left;
+}
+
+/* 配信タイトルなど */
+.songRecord div {
+    color: #b8b8cc;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* アクセス数 */
+.songRecord .accessInfo {
+    color: #d4c5ff;
+    font-weight: bold;
+}
+
+/* YouTube再生ボタン */
+.songRecord .playButton {
+    display: inline-block;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+
+    background-color: #a78bfa;
+    color: #131525;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* マウスを乗せたとき */
+.songRecord .playButton:hover {
+    background-color: #c4b5fd;
+    text-decoration: none;
+}
+
+/* ブックマークボタン */
+.songRecord .bookmarkButton {
+    display: block;
+    margin: 18px 0 0;
+    padding: 10px 18px;
+}
+
+/* 登録済みブックマーク */
+.songRecord .bookmarkButton[aria-pressed="true"] {
+    background-color: #a78bfa;
+    color: #131525;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .songRecord {
+        margin: 8px;
+        padding: 15px;
+    }
+
+    .songRecord .playButton {
+        width: 100%;
+        text-align: center;
+    }
+
+    .songRecord .bookmarkButton {
+        width: 100%;
+    }
+
+}
+
+/* 配信タイトル */
+.songRecord div {
+    overflow-wrap: anywhere;
+    white-space: normal;
+    line-height: 1.8;
+}
+
+/* 配信日 */
+.songRecord .streamDate {
+    color: #c5a8ff;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* 全データバックアップ */
+#exportAllButton {
+    width: 280px;
+    max-width: 100%;
+}
+
+/* 復元ファイル選択 */
+#importAllFile {
+    width: 280px;
+    max-width: 100%;
+    padding: 10px;
+
+    background-color: #252840;
+    color: white;
+
+    border-radius: 8px;
+}
+
+/* 実行結果 */
+#allBackupMessage {
+    color: #c5a8ff;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+/* コメント登録先の選択 */
+#commentStreamSelect {
+    display: block;
+
+    width: 100%;
+    max-width: 600px;
+
+    margin: 15px auto;
+    padding: 12px;
+
+    background-color: #252840;
+    color: white;
+
+    border: 1px solid #454964;
+    border-radius: 8px;
+
+    font-size: 15px;
+}
+
+/* 登録先の表示 */
+#commentStreamMessage {
+    color: #c5a8ff;
+    font-size: 14px;
+    margin: 15px auto;
+}
+
+/* 配信情報の更新候補 */
+#videoUpdateResults {
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.streamUpdateBox {
+    background-color: #252840;
+    border: 1px solid #454964;
+    border-radius: 12px;
+
+    padding: 20px;
+    margin-bottom: 15px;
+
+    text-align: left;
+}
+
+.streamUpdateBox h3 {
+    color: #c5a8ff;
+}
+
+.streamUpdateBox p {
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.streamUpdateBox button {
+    margin-top: 10px;
+}
+
+.streamUpdateBox button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* 登録済み配信一覧 */
+#registeredStreams {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+/* 配信情報のカード */
+.registeredStreamItem {
+    background-color: #252840;
+    border: 1px solid #454964;
+    border-radius: 10px;
+
+    padding: 20px;
+    margin-bottom: 15px;
+
+    text-align: left;
+}
+
+/* 配信タイトル */
+.registeredStreamItem h4 {
+    color: #c5a8ff;
+    font-size: 17px;
+    margin: 0 0 15px;
+
+    overflow-wrap: anywhere;
+}
+
+/* 詳細情報 */
+.registeredStreamItem p {
+    color: #b8b8cc;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* YouTubeリンク */
+.registeredStreamItem a {
+    display: inline-block;
+    margin-top: 10px;
+
+    color: #c5a8ff;
+    text-decoration: none;
+}
+
+/* リンクにマウスを乗せたとき */
+.registeredStreamItem a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================
+   STEP 24-5 曲一覧スクロール
+========================== */
+
+.songListContainer {
+    max-height: 350px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: 10px;
+    margin: 10px 0;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    background-color: #1b1e32;
+}
+
+/* ==========================
+   STEP 24-5 入力欄の改善
+========================== */
+
+/* 曲ごとの入力行 */
+.songEditRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* チェックボックス */
+.songEditRow .songCheck {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+/* 開始時刻 */
+.songEditRow .songTime {
+    width: 110px;
+    min-width: 110px;
+    box-sizing: border-box;
+}
+
+/* 曲名 */
+.songEditRow .songTitle {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* 登録済みラベル */
+.registeredSongLabel {
+    color: #6ee7b7;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .songEditRow {
+        flex-wrap: wrap;
+    }
+
+    .songEditRow .songTitle {
+        flex: 1 1 100%;
+    }
+
+    .registeredSongLabel {
+        width: 100%;
+        margin-left: 28px;
+    }
+
+}
+
+/* ==========================
+   STEP 24-5 操作ボタン
+========================== */
+
+/* 全選択・全解除ボタン */
+.selectionButtons {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+/* ボタン共通 */
+.selectionButtons button {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .selectionButtons {
+        flex-wrap: wrap;
+    }
+
+    .selectionButtons button {
+        flex: 1 1 100%;
+        min-height: 44px;
+    }
+
+}
+
+/* ==========================
+   STEP 24-5 登録ボタン
+========================== */
+
+.registerSongsButton {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    margin: 15px 0;
+
+    background-color: #198754;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.registerSongsButton:hover {
+    background-color: #146c43;
+}
+
+.registerSongsButton:active {
+    background-color: #0f5132;
+}
+
+/* ==========================
+   STEP 26-4 検索結果の見出し
+========================== */
+
+/* 曲名グループ */
+.songGroup {
+    border: 1px solid #454964;
+    transition: border-color 0.2s;
+}
+
+/* 開いているグループ */
+.songGroup[open] {
+    border-color: #a78bfa;
+}
+
+/* 見出し */
+.songGroup summary {
+    position: relative;
+    padding: 18px 45px 18px 20px;
+    line-height: 1.6;
+    list-style: none;
+}
+
+/* 標準の開閉マークを非表示 */
+.songGroup summary::-webkit-details-marker {
+    display: none;
+}
+
+/* 開閉マーク */
+.songGroup summary::after {
+    content: "＋";
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    font-weight: bold;
+    color: #c5a8ff;
+}
+
+/* 開いているとき */
+.songGroup[open] summary::after {
+    content: "－";
+}
+
+/* キーボード操作時 */
+.songGroup summary:focus-visible {
+    outline: 2px solid #c5a8ff;
+    outline-offset: -3px;
+}
+
+/* ==========================
+   STEP 26-4 検索結果の情報整理
+========================== */
+
+/* 歌唱記録カード */
+.songRecord {
+    padding: 22px;
+    margin: 12px;
+    border-radius: 12px;
+    background-color: #1b1e32;
+    border: 1px solid #454964;
+}
+
+/* 配信情報など */
+.songRecord div {
+    margin-top: 8px;
+    line-height: 1.7;
+    font-size: 14px;
+    color: #c7c7d9;
+    overflow-wrap: anywhere;
+}
+
+/* 配信日 */
+.songRecord .streamDate {
+    color: #c5a8ff;
+    font-weight: bold;
+}
+
+/* アクセス数 */
+.songRecord .accessInfo {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+
+    background-color: #30284d;
+    color: #e0d4ff;
+
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .songRecord {
+        padding: 15px;
+        margin: 8px;
+    }
+
+    .songRecord div {
+        font-size: 13px;
+    }
+
+}
+
+/* ==========================
+   STEP 26-4 ボタンのデザイン統一
+========================== */
+
+/* 再生・ブックマークボタン共通 */
+.songRecord .playButton,
+.songRecord .bookmarkButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+/* 再生ボタン */
+.songRecord .playButton {
+    background-color: #a78bfa;
+    color: #131525;
+}
+
+/* ブックマークボタン */
+.songRecord .bookmarkButton {
+    background-color: #51476f;
+    color: white;
+    border: 1px solid #71658f;
+}
+
+/* マウスを乗せたとき */
+.songRecord .playButton:hover,
+.songRecord .bookmarkButton:hover {
+    transform: translateY(-2px);
+}
+
+/* クリックしたとき */
+.songRecord .playButton:active,
+.songRecord .bookmarkButton:active {
+    transform: translateY(0);
+}
+
+/* キーボード操作時 */
+.songRecord .playButton:focus-visible,
+.songRecord .bookmarkButton:focus-visible {
+    outline: 3px solid #c5a8ff;
+    outline-offset: 3px;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .songRecord .playButton,
+    .songRecord .bookmarkButton {
+        width: 100%;
+        min-height: 48px;
+    }
+
+}
+
+/* ==========================
+   STEP 26-5 タブのデザイン統一
+========================== */
+
+/* タブボタン共通 */
+.tabButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 20px;
+
+    border: 1px solid #454964;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.4;
+
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* マウスを乗せたとき */
+.tabButton:hover {
+    background-color: #393d5c;
+    border-color: #a78bfa;
+}
+
+/* 選択中のタブ */
+.tabButton.active {
+    background-color: #a78bfa;
+    color: #131525;
+    border-color: #c5a8ff;
+}
+
+/* 選択中のタブにマウスを乗せたとき */
+.tabButton.active:hover {
+    background-color: #c4b5fd;
+}
+
+/* キーボード操作時 */
+.tabButton:focus-visible {
+    outline: 3px solid #c5a8ff;
+    outline-offset: 3px;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .tabButton {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+}
+
+/* ==========================
+   再生ボタンの文字色修正
+========================== */
+
+#searchResults .songRecord a.playButton,
+#searchResults .songRecord a.playButton:visited {
+    background-color: #a78bfa;
+    color: #131525;
+}
+
+/* マウスを乗せたとき */
+#searchResults .songRecord a.playButton:hover {
+    background-color: #c4b5fd;
+    color: #131525;
+}
+
+/* ==========================
+   STEP 26-5 管理画面ボタン
+========================== */
+
+/* 編集ボタン */
+.editStreamButton {
+    background-color: #a78bfa;
+    color: #131525;
+
+    padding: 10px 18px;
+    margin: 10px 8px 0 0;
+
+    border-radius: 8px;
+    font-weight: bold;
+    min-height: 44px;
+}
+
+/* 編集ボタンにマウスを乗せたとき */
+.editStreamButton:hover {
+    background-color: #c4b5fd;
+}
+
+/* 削除ボタン */
+.deleteStreamButton {
+    background-color: #b91c1c;
+    color: white;
+
+    padding: 10px 18px;
+    margin: 10px 0 0;
+
+    border-radius: 8px;
+    font-weight: bold;
+    min-height: 44px;
+}
+
+/* 削除ボタンにマウスを乗せたとき */
+.deleteStreamButton:hover {
+    background-color: #dc2626;
+}
+
+/* キーボード操作時 */
+.editStreamButton:focus-visible,
+.deleteStreamButton:focus-visible {
+    outline: 3px solid #c5a8ff;
+    outline-offset: 3px;
+}
+
+
+/* STEP 26-5 配信情報の更新・登録ボタン */
+
+.streamUpdateBox button {
+    background-color: #a78bfa;
+    color: #131525;
+    padding: 12px 20px;
+    min-height: 44px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.streamUpdateBox button:hover {
+    background-color: #c4b5fd;
+}
+
+.streamUpdateBox button:focus-visible {
+    outline: 3px solid #c5a8ff;
+    outline-offset: 3px;
+}
+
+.streamUpdateBox button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .streamUpdateBox button {
+        width: 100%;
+    }
+}
+
+/* ==========================
+   STEP 26-5 配信編集フォーム
+========================== */
+
+.editStreamForm {
+    margin-top: 15px;
+    padding: 15px;
+
+    background-color: #1b1e32;
+    border: 1px solid #454964;
+    border-radius: 10px;
+}
+
+/* 入力項目 */
+.editStreamForm label {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #c5a8ff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 入力欄 */
+.editStreamForm input {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+
+    margin-top: 8px;
+    padding: 12px;
+
+    background-color: #252840;
+    color: white;
+
+    border: 1px solid #454964;
+    border-radius: 8px;
+}
+
+/* ==========================
+   STEP 26-5 保存・キャンセル
+========================== */
+
+/* 保存ボタン */
+.saveStreamButton {
+    background-color: #198754;
+    color: white;
+
+    padding: 12px 20px;
+    min-height: 44px;
+
+    border-radius: 8px;
+    font-weight: bold;
+
+    margin: 10px 8px 0 0;
+}
+
+.saveStreamButton:hover {
+    background-color: #146c43;
+}
+
+/* キャンセルボタン */
+.cancelStreamButton {
+    background-color: #57516f;
+    color: white;
+
+    padding: 12px 20px;
+    min-height: 44px;
+
+    border-radius: 8px;
+    font-weight: bold;
+
+    margin: 10px 0 0;
+}
+
+.cancelStreamButton:hover {
+    background-color: #71658f;
+}
+
+/* キーボード操作時 */
+.saveStreamButton:focus-visible,
+.cancelStreamButton:focus-visible {
+    outline: 3px solid #c5a8ff;
+    outline-offset: 3px;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .saveStreamButton,
+    .cancelStreamButton {
+        width: 100%;
+        margin: 10px 0 0;
+    }
+
+}
+
+
+/* ==========================
+   STEP 26-6 全体デザイン調整
+========================== */
+
+/* ページ全体 */
+body {
+    line-height: 1.7;
+}
+
+/* 見出し */
+h1, h2, h3, h4 {
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+/* タブ内の見出し */
+.tabContent h2 {
+    margin-bottom: 25px;
+    color: #c5a8ff;
+}
+
+/* タブ内の説明文 */
+.tabContent > p {
+    color: #b8b8cc;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ボタン共通 */
+button {
+    font-family: inherit;
+    line-height: 1.4;
+}
+
+/* 入力欄共通 */
+input,
+select {
+    font-family: inherit;
+}
+
+/* カード共通 */
+.songGroup,
+.bookmarkItem,
+.rankingItem,
+.setlistBox,
+.registeredStreamItem,
+.streamUpdateBox {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ==========================
+   STEP 26-6 配色の最終統一
+========================== */
+
+:root {
+    --bg-main: #909EC8;
+    --bg-card: #252840;
+    --bg-card-dark: #1b1e32;
+
+    --text-main: #ffffff;
+    --text-sub: #b8b8cc;
+
+    --accent: #a78bfa;
+    --accent-light: #c5a8ff;
+
+    --border-color: #454964;
+
+    --success: #198754;
+    --danger: #b91c1c;
+}
+
+/* ページ全体 */
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+/* カードの背景 */
+.songGroup,
+.bookmarkItem,
+.rankingItem,
+.setlistBox,
+.registeredStreamItem,
+.streamUpdateBox {
+    background-color: var(--bg-card);
+}
+
+/* サブテキスト */
+.songRecord div,
+.bookmarkItem p,
+.rankingCount {
+    color: var(--text-sub);
+}
+
+/* 見出し */
+h1,
+.tabContent h2 {
+    color: var(--accent-light);
+}
+
+/* カードの枠線 */
+.songGroup,
+.registeredStreamItem,
+.streamUpdateBox {
+    border-color: var(--border-color);
+}
+
+/* ==========================
+   STEP 26-6 明るい背景への対応
+========================== */
+
+/* サイトタイトル */
+h1 {
+    color: #30264f;
+}
+
+/* タブ内の見出し */
+.tabContent h2 {
+    color: #30264f;
+}
+
+/* サイトの説明文 */
+body > p {
+    color: #20263d;
+}
+
+/* 並び替えラベル */
+.searchOptions label {
+    color: #30264f;
+    font-weight: bold;
+}
+
+/* 検索件数 */
+#searchCount {
+    color: #30264f;
+}
+
+/* タブ内の説明文 */
+.tabContent > p {
+    color: #30264f;
+}
+/* ==========================
+   STEP 26-6 カードの最終調整
+========================== */
+
+/* カード共通 */
+.songGroup,
+.bookmarkItem,
+.rankingItem,
+.setlistBox,
+.registeredStreamItem,
+.streamUpdateBox {
+    border: 1px solid #4f5475;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 18px rgba(24, 26, 50, 0.18);
+
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+/* マウスを乗せたとき */
+.songGroup:hover,
+.bookmarkItem:hover,
+.rankingItem:hover,
+.setlistBox:hover,
+.registeredStreamItem:hover,
+.streamUpdateBox:hover {
+    box-shadow: 0 8px 22px rgba(24, 26, 50, 0.25);
+}
+
+/* 開いている曲名グループ */
+.songGroup[open] {
+    border-color: #a78bfa;
+}
+
+/* カード内の文字 */
+.bookmarkItem,
+.rankingItem,
+.setlistBox,
+.registeredStreamItem,
+.streamUpdateBox {
+    color: #ffffff;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+
+    .songGroup,
+    .bookmarkItem,
+    .rankingItem,
+    .setlistBox,
+    .registeredStreamItem,
+    .streamUpdateBox {
+        border-radius: 10px;
+    }
+
+}
+
+/* ==========================
+   STEP 26-6 タブの視認性改善
+========================== */
+
+/* 選択中のタブ */
+.tabButton.active {
+    background-color: #514078;
+    color: #ffffff;
+    border: 2px solid #d4c5ff;
+}
+
+/* 選択中のタブにマウスを乗せたとき */
+.tabButton.active:hover {
+    background-color: #65518f;
+    color: #ffffff;
+}
+
+/* キーボード操作時 */
+.tabButton:focus-visible {
+    outline: 3px solid #30264f;
+    outline-offset: 3px;
+}
+
+/* 未選択タブ */
+.tabButton:not(.active) {
+    background-color: #252840;
+    color: #e0d4ff;
+}
+
+/* 未選択タブにマウスを乗せたとき */
+.tabButton:not(.active):hover {
+    background-color: #393d5c;
+}

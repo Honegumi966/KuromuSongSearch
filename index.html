@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>夜乃くろむ 歌枠検索</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>夜乃くろむ 歌枠検索サイト</h1>
+
+    <p>好きな曲を検索できます。</p>
+
+
+    <!-- タブ切り替えボタン -->
+    <nav class="tabMenu" aria-label="ページ切り替え">
+
+        <button class="tabButton active" data-tab="searchTab">
+            🔍 検索
+        </button>
+
+        <button class="tabButton" data-tab="rankingTab">
+            🏆 ランキング
+        </button>
+
+        <button class="tabButton" data-tab="bookmarkTab">
+            ♡ ブックマーク
+        </button>
+
+        
+
+    </nav>
+
+
+    <!-- 検索タブ -->
+    <section id="searchTab" class="tabContent active">
+
+        <h2>曲名検索</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="曲名を入力してください"
+        >
+
+        <button id="searchButton">検索</button>
+
+<!-- 検索結果の操作 -->
+<div class="searchOptions">
+
+    <label for="sortSelect">
+        並び替え：
+    </label>
+
+    <select id="sortSelect">
+
+        <option value="name">
+            曲名順
+        </option>
+
+        <option value="count">
+            歌唱記録数順
+        </option>
+
+        <option value="popular">
+            人気順
+        </option>
+
+    </select>
+
+</div>
+
+<!-- 検索結果の件数 -->
+<p id="searchCount" aria-live="polite"></p>
+
+<!-- 検索結果 -->
+<div id="searchResults"></div>
+
+    </section>
+
+
+    <!-- ランキングタブ -->
+    <section id="rankingTab" class="tabContent">
+
+        <h2>🏆 人気ランキング</h2>
+
+        <p>リンクのアクセス数が多い曲を表示します。</p>
+
+        <div id="rankingResults"></div>
+
+    </section>
+
+
+    <!-- ブックマークタブ -->
+    <section id="bookmarkTab" class="tabContent">
+
+        <h2>♡ ブックマーク</h2>
+
+        <p>お気に入りの歌唱記録を保存できます。</p>
+
+        <div id="bookmarkResults"></div>
+
+    </section>
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
